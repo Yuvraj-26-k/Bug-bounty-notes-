@@ -29,3 +29,11 @@ Thank you for visiting this repository and being part of the learning journey. F
 
 Keep learning. Keep building. Keep growing.
 <------------------------------------------------------------------------------------------------------------------------------------------------------>
+
+## Responsible disclosure handoff
+
+1. Record the program's scope, contact channel, and publication rules before handling any evidence.
+2. Summarize the affected feature, the observed behavior, and the potential impact separately.
+3. Include the minimum redacted evidence needed for the program to assess the report. Remove credentials, session identifiers, and personal data.
+4. Record when the report was submitted, the triage response, and any remediation status.
+5. Coordinate publication with the program and record the agreed disclosure date.
